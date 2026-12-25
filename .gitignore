@@ -2,3 +2,4 @@ android/build/
 android/out/
 android/data/
 backup-*/
+/build/

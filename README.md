@@ -1,6 +1,6 @@
 # Didgeridoo 1.3
 
-A didgeridoo you can play on your keyboard, mouse or touchscreen, for Windows and any modern browser. Hold to blow the drone, change the shape of your mouth to bring out the overtones, and add toots, barks, howls and tongue accents. Every sound is synthesized live with the Web Audio API, so there are no audio files and the app needs no internet.
+A didgeridoo you can play on your keyboard, mouse or touchscreen, for macOS, Windows and any modern browser. Hold to blow the drone, change the shape of your mouth to bring out the overtones, and add toots, barks, howls and tongue accents. Every sound is synthesized live with the Web Audio API, so there are no audio files and the app needs no internet.
 
 **▶ Play it in your browser: https://rpg86x.github.io/didgeridoo/**
 
@@ -52,6 +52,18 @@ Volume, reverb and tempo sliders are at the bottom of the window. The app rememb
 ## Languages
 
 English (default) and Dutch, plus German, French and Spanish. Pick another language in the menu at the top right. On first start the app uses your system language if it's available.
+
+## Install (macOS)
+
+[Download Didgeridoo 1.3 for Mac](https://github.com/rpg86x/didgeridoo/raw/refs/heads/macos/Didgeridoo-1.3-macOS.zip) · Apple silicon and Intel · macOS 13 or later
+
+Unzip the download, drag Didgeridoo.app to Applications and open it. Choose a pitch in the Tuning menu or press 1–6. Hold Space to play, or click and drag along the instrument to shape the sound. Escape stops the drone, rhythm and song playback.
+
+This offline app is ad hoc signed and has not been notarized by Apple. macOS may block the downloaded app.
+
+### Build and test
+
+With the Xcode Command Line Tools installed, run `bash macos/build.sh` from the repository root. Run `build/Didgeridoo.app/Contents/MacOS/Didgeridoo --test` for muted tests of the six tunings, simulated mouse and keyboard input, and song controls using temporary settings.
 
 ## Install (Windows)
 
